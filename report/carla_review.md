@@ -8,9 +8,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 0043cbf5.png](../labels_carla/overlay/0043cbf5.png)
 
-- Hiện trạng: chập tối, mưa, mây, sương mù, người đừng bên cạnh và hướng di chuyển ngược chiều xe bux (không giống với kịch bản băng ngang phía trước xe bus), không có xe, người khác.
-- Nhận xét nhãn: có hai nhãn, bus và person, box và mask sát vật
-- Cần cải thiện kịch bản: Cần làm rõ hành động băng qua ngang phía trước xe bus là phía nào trong hệ toạ độ (làm rõ hướng di chuyển của cả xe và người)
+- Hiện trạng: chập tối, trời âm u; **không thấy hạt mưa**, mặt bãi đỗ xám ẩm nhưng không có vũng hay phản chiếu. Xe buýt trắng sọc xanh nằm ngang giữa khung, đầu xe quay phải, chiếm gần nửa chiều rộng. Một người đi bộ băng **từ trái sang phải, phía trước xe buýt** (thân người che lên thân xe). Không thấy xe hay người nào khác; nền có toà nhà gạch đỏ bên trái, nhà trắng bên phải.
+- Nhận xét nhãn: 2 box nhìn thấy. `bus` id1 `[224, 73, 579, 242]`, visibility 0.986 — box ôm sát thân xe, chỉ hụt phần bị người che. `person` id3 `[528, 208, 42, 128]`, visibility 1.00 — box sát, đủ cả chân. Mask phủ đúng thân xe và người, không tràn ra mặt đường. Còn **11 `car` và 3 `person` có `bbox_xywh = null`, visibility 0** — có trong scene nhưng bị che hoàn toàn nên không có box.
+- Cần cải thiện kịch bản: mưa 42 gần như không hiện — tăng lên khoảng 70 và kiểm tra wetness để thấy hạt mưa cùng phản chiếu trên mặt đường. Thêm ít nhất một xe con trong làn trước camera (8–15 m) vì kịch bản yêu cầu "một xe con phía trước"; 11 xe hiện có đều nằm ngoài tầm nhìn hoặc bị che. Sương 12 không thấy — nếu muốn ca sương phải tăng lên 30–40.
 
 ## 02. 097fbf54.png
 
@@ -18,9 +18,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 097fbf54.png](../labels_carla/overlay/097fbf54.png)
 
-- Hiện trạng: chập tối, mưa, mây, sương mù, người đứng bên cạnh và hướng di chuyển cùng chiều xe bus, không có xe hay người nào khác.
-- Nhận xét nhãn: có hai nhãn, bus và person, box và mask sát vật
-- Cần cải thiện kịch bản: Làm rõ hướng di chuyển của xe bus và người. Và kịch bản: băng ngang phía trước xe buýt.
+- Hiện trạng: đêm, đèn đường vàng; xe buýt trắng sọc xanh nằm ngang, đầu xe bên phải, áp sát bức tường đá bên phải. Người đi bộ băng **từ trái sang phải, phía trước xe**, gần đầu xe. Tán cây che một phần thân trước xe buýt. Mặt đường có vệt sáng phản chiếu dưới đèn nhưng **không có hạt mưa**.
+- Nhận xét nhãn: `bus` id1 `[96, 52, 659, 271]`, visibility 0.938 — box đúng nhưng thấp hơn các ảnh khác vì tán cây che thân/kính trước; nếu cần box bám phần nhìn thấy chính xác hơn thì nên cắt bỏ vùng cây. `person` id3 `[620, 207, 48, 145]`, visibility 1.00 — sát. Còn **29 `car` và 10 `person` có bbox null, visibility 0**.
+- Cần cải thiện kịch bản: mưa chưa hiện dù đặt 42 — tăng và kiểm tra lại tham số wetness. Đặt một xe con phía trước trong cùng làn (kịch bản yêu cầu) thay vì 29 xe nằm ngoài khung. Dời cây khỏi vùng che xe buýt để visibility của `bus` về gần 1.0, giúp box/mask sạch hơn.
 
 ## 03. 1351ff43.png
 
@@ -28,9 +28,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 1351ff43.png](../labels_carla/overlay/1351ff43.png)
 
-- Hiện trạng: chập tối, mưa/ mây / sương mù có nhưng không rõ ràng. Người đứng cạnh hông xe bus, hướng di chuyển hai vật ngược chiều. Không có xe, người khác.
-- Nhận xét nhãn: có hai nhãn, bus và person, box và mask sát vật
-- Cần cải thiện kịch bản: Làm rõ hướng di chuyển của xe bus và người. Và kịch bản: băng ngang phía trước xe buýt.
+- Hiện trạng: đêm, đèn đường; xe buýt ngang giữa khung, đầu xe bên phải. Người đi bộ băng **từ phải sang trái, phía trước xe**, ở giữa thân xe — ngược chiều với các frame 01, 02. Bên phải có đèn giao thông và toà nhà trắng. Mặt đường hơi bóng nhưng **không thấy hạt mưa**.
+- Nhận xét nhãn: `bus` id1 `[133, 75, 569, 240]`, visibility 0.987; `person` id3 `[394, 210, 40, 120]`, visibility 0.999 — cả hai box sát, mask không tràn. Còn **5 `car` có bbox null, visibility 0**.
+- Cần cải thiện kịch bản: mưa chưa hiện; thêm một xe con phía trước. Frame này nên giữ làm mẫu hướng băng ngược lại (phải → trái) để bộ dữ liệu không chỉ có một chiều đi bộ.
 
 ## 04. 1ec8b76a.png
 
@@ -38,9 +38,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 1ec8b76a.png](../labels_carla/overlay/1ec8b76a.png)
 
-- Hiện trạng: chập tối, mưa, mây, sương mù, người đứng bên cạnh và hướng di chuyển cùng chiều xe bus, có xe ô tô con khác phía background.
-- Nhận xét nhãn: có 3 nhãn bus, car, person. Box và mask sát vật
-- Cần cải thiện kịch bản: Làm rõ hướng di chuyển của xe bus và người. Và kịch bản: băng ngang phía trước xe buýt.
+- Hiện trạng: đêm, đèn đường; xe buýt nằm ngang, **một thân cây che mép trái thân xe**. Người đi bộ băng **từ phải sang trái, phía trước xe**, gần bánh sau. Bên phải, trên nhánh đường phía sau, có một xe thể thao đỏ đang chạy. Không thấy hạt mưa; mặt đường khô.
+- Nhận xét nhãn: `bus` id1 `[175, 86, 533, 230]`, visibility 0.926 — thấp nhất trong 7 ảnh vì cây che; mask đã bỏ phần bị cây khuất nên vẫn đúng. `person` id3 `[264, 200, 44, 123]`, visibility 1.00. `car` id16 `[774, 227, 129, 39]`, visibility 1.00 — box đúng nhưng vật chỉ 129×39 px và nằm trên đường phía sau, **không phải "xe con phía trước"** như kịch bản. Còn **23 `car` và 11 `person` có bbox null**.
+- Cần cải thiện kịch bản: dời cây ra khỏi tầm nhìn xe buýt để `bus` đạt visibility gần 1.0; đặt xe con trong cùng làn trước camera; bật mưa rõ hơn.
 
 ## 05. 2b359456.png
 
@@ -48,9 +48,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 2b359456.png](../labels_carla/overlay/2b359456.png)
 
-- Hiện trạng: chập tối, không mưa, có mây / sương mù, người đứng bên cạnh và hướng di chuyển cùng chiều xe bus. Không có người, xe nào khác.
-- Nhận xét nhãn: có 3 nhãn bus, car, person. Nhãn car nhận diện vật thể nhỏ, bị occlucded, chỉ nhận diện được < 5 - 10%. Box và mask sát vật.
-- Cần cải thiện kịch bản: Làm rõ hướng di chuyển của xe bus và người. Và kịch bản: băng ngang phía trước xe buýt.
+- Hiện trạng: đêm; xe buýt rất lớn, chiếm gần hết nửa trái khung, đầu xe bên phải. Người đi bộ băng **từ trái sang phải, phía trước xe**, ở giữa khung. Bên phải là vỉa hè, chậu hoa và toà nhà. Mặt đường khô, **không thấy mưa**.
+- Nhận xét nhãn: `bus` id1 `[20, 25, 713, 316]`, visibility 0.987; `person` id3 `[409, 205, 46, 156]`, visibility 0.999 — sát. **Vấn đề: `car` id4 `[444, 295, 77, 5]`, visibility 0.012** — chỉ còn dải 77×5 px (1,2% nhìn thấy) dưới gầm xe buýt. Đây là box rác dưới ngưỡng ~20×20, nên loại khỏi nhãn hoặc đánh dấu che hoàn toàn. Còn **2 `car`, 7 `person` có bbox null**.
+- Cần cải thiện kịch bản: mưa chưa hiện; đặt xe con rõ ràng trong làn trước thay vì để hở một dải 5 px; thêm bước lọc box nhỏ khi xuất nhãn (bỏ vật < 20 px hoặc visibility < 5%).
 
 ## 06. 316d1bd3.png
 
@@ -58,9 +58,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 316d1bd3.png](../labels_carla/overlay/316d1bd3.png)
 
-- Hiện trạng: chập tối, không mưa, có mây / sương mù, người đứng bên cạnh và hướng di chuyển cùng chiều xe bus. Không có người, xe nào khác.
-- Nhận xét nhãn: có hai nhãn, bus và person, box và mask sát vật.
-- Cần cải thiện kịch bản: Làm rõ hướng di chuyển của xe bus và người. Và kịch bản: băng ngang phía trước xe buýt.
+- Hiện trạng: đêm; xe buýt nằm ngang, đầu xe bên phải. Người đi bộ băng **từ trái sang phải, phía trước xe**, gần đầu xe. Bên trái là tường và cột đèn, bên phải là nhà trắng mái đỏ. Mặt đường khô, **không thấy mưa hay phản chiếu**.
+- Nhận xét nhãn: `bus` id1 `[180, 69, 628, 255]`, visibility 0.985; `person` id3 `[560, 208, 44, 138]`, visibility 1.00 — sát, mask gọn. Còn **8 `car` và 2 `person` có bbox null**.
+- Cần cải thiện kịch bản: mưa chưa hiện; thêm xe con phía trước; bố cục gần giống 04 (xe buýt áp sát tường/nhà) nên đổi vị trí camera hoặc hướng đường để 7 frame không trùng khung.
 
 ## 07. 3c3a5540.png
 
@@ -68,9 +68,9 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 ![nhãn 3c3a5540.png](../labels_carla/overlay/3c3a5540.png)
 
-- Hiện trạng: chập tối, mưa không rõ, có mây / sương mù, người đứng bên cạnh và hướng di chuyển cùng chiều xe bus. Có một xe con phía sau xe bus nhìn rõ 100%, một xe khác ở bên cạnh xe bus nhìn rõ 10%.
-- Nhận xét nhãn: Có 4 nhãn, 2 car, 1 bus, 1 person. Box và mask sát vật thể.
-- Cần cải thiện kịch bản: Làm rõ hướng di chuyển của xe bus, người, xe con. Và kịch bản: băng ngang phía trước xe buýt.
+- Hiện trạng: đêm; xe buýt nằm ngang giữa khung, đầu xe bên phải. Người đi bộ băng **từ phải sang trái, phía trước xe**. Bên trái có xe thể thao xanh đậm đang chạy, **bị cắt ở mép trái khung**; bên phải là toà nhà gạch đỏ. Không thấy hạt mưa; có vệt đỏ phản chiếu dưới gầm xe buýt.
+- Nhận xét nhãn: `bus` id1 `[265, 88, 554, 228]`, visibility 0.986; `person` id3 `[500, 211, 38, 119]`, visibility 1.00 — sát. `car` id12 `[0, 233, 207, 71]`, visibility 0.935 — xe xanh **bị cắt bởi biên trái** (x = 0), box chỉ phủ phần thấy nên thiếu phần đầu xe. `car` id7 `[428, 283, 82, 18]`, visibility 0.183 — chỉ còn 18,3% dưới gầm xe buýt, box 82×18 px. **Không xe nào trong frame đạt visibility 1.0.** Còn **8 `car` và 2 `person` có bbox null**.
+- Cần cải thiện kịch bản: đặt xe con phía trước trong cùng làn; tránh để xe bị cắt biên (dời camera hoặc dời xe) vì box thiếu một phần; bật mưa rõ hơn.
 
 ## 08. 40394169.png
 

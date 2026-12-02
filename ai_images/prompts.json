@@ -1,0 +1,272 @@
+{
+  "g1_01.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese street at dusk, a city bus parked crosswise blocking the lane, a child in a red jacket stepping out from behind the bus, only legs and red shoes visible under the bus, body hidden",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1736
+  },
+  "_candidates/g1_01_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese street at dusk, a city bus parked crosswise blocking the lane, a child in a red jacket stepping out from behind the bus, only legs and red shoes visible under the bus, body hidden",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2736
+  },
+  "g1_02.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese street at dusk, a city bus parked crosswise blocking the lane, a child in a red jacket stepping out from behind the bus, upper body emerging from behind the bus bumper, half hidden",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1743
+  },
+  "_candidates/g1_02_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese street at dusk, a city bus parked crosswise blocking the lane, a child in a red jacket stepping out from behind the bus, upper body emerging from behind the bus bumper, half hidden",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2743
+  },
+  "g1_03.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese street at dusk, a city bus parked crosswise blocking the lane, a child in a red jacket stepping out from behind the bus, child in the middle of the lane, bus at the right edge",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1750
+  },
+  "_candidates/g1_03_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese street at dusk, a city bus parked crosswise blocking the lane, a child in a red jacket stepping out from behind the bus, child in the middle of the lane, bus at the right edge",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2750
+  },
+  "g1_04.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese street at dusk, a city bus parked crosswise blocking the lane, a child in a red jacket stepping out from behind the bus, child running across, motion blur on the legs",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1757
+  },
+  "_candidates/g1_04_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese street at dusk, a city bus parked crosswise blocking the lane, a child in a red jacket stepping out from behind the bus, child running across, motion blur on the legs",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2757
+  },
+  "g1_05.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese street at dusk, a city bus parked crosswise blocking the lane, a child in a red jacket stepping out from behind the bus, one child in front of the bus, a second still behind it",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1764
+  },
+  "_candidates/g1_05_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese street at dusk, a city bus parked crosswise blocking the lane, a child in a red jacket stepping out from behind the bus, one child in front of the bus, a second still behind it",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2764
+  },
+  "g2_01.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Hanoi street at night, heavy rain, visible rain streaks in the headlights, wet asphalt with red taillight reflections, a pedestrian in a raincoat crossing, pedestrian on a zebra crossing under the streetlight",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1836
+  },
+  "_candidates/g2_01_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Hanoi street at night, heavy rain, visible rain streaks in the headlights, wet asphalt with red taillight reflections, a pedestrian in a raincoat crossing, pedestrian on a zebra crossing under the streetlight",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2836
+  },
+  "g2_02.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Hanoi street at night, heavy rain, visible rain streaks in the headlights, wet asphalt with red taillight reflections, a pedestrian in a raincoat crossing, road dominated by reflections, pedestrian almost a silhouette",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1843
+  },
+  "_candidates/g2_02_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Hanoi street at night, heavy rain, visible rain streaks in the headlights, wet asphalt with red taillight reflections, a pedestrian in a raincoat crossing, road dominated by reflections, pedestrian almost a silhouette",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2843
+  },
+  "g2_03.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Hanoi street at night, heavy rain, visible rain streaks in the headlights, wet asphalt with red taillight reflections, a pedestrian in a raincoat crossing, pedestrian stepping off a bus stopped at the curb",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1850
+  },
+  "_candidates/g2_03_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Hanoi street at night, heavy rain, visible rain streaks in the headlights, wet asphalt with red taillight reflections, a pedestrian in a raincoat crossing, pedestrian stepping off a bus stopped at the curb",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2850
+  },
+  "g2_04.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Hanoi street at night, heavy rain, visible rain streaks in the headlights, wet asphalt with red taillight reflections, a pedestrian in a raincoat crossing, two pedestrians between stopped cars, one with an umbrella",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1857
+  },
+  "_candidates/g2_04_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Hanoi street at night, heavy rain, visible rain streaks in the headlights, wet asphalt with red taillight reflections, a pedestrian in a raincoat crossing, two pedestrians between stopped cars, one with an umbrella",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2857
+  },
+  "g2_05.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Hanoi street at night, heavy rain, visible rain streaks in the headlights, wet asphalt with red taillight reflections, a pedestrian in a raincoat crossing, rain spray from the car ahead, no rain on the glass",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1864
+  },
+  "_candidates/g2_05_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Hanoi street at night, heavy rain, visible rain streaks in the headlights, wet asphalt with red taillight reflections, a pedestrian in a raincoat crossing, rain spray from the car ahead, no rain on the glass",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2864
+  },
+  "g3_01.png": {
+    "prompt": "dashcam photo, 16:9, realistic, narrow Vietnamese alley in daylight, parked cars along the wall, a small bus ahead, two people walking, car hood at the bottom of the frame, harsh midday sun, hard shadows across the alley",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1936
+  },
+  "_candidates/g3_01_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, narrow Vietnamese alley in daylight, parked cars along the wall, a small bus ahead, two people walking, car hood at the bottom of the frame, harsh midday sun, hard shadows across the alley",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2936
+  },
+  "g3_02.png": {
+    "prompt": "dashcam photo, 16:9, realistic, narrow Vietnamese alley in daylight, parked cars along the wall, a small bus ahead, two people walking, car hood at the bottom of the frame, overcast flat light, no shadows",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1943
+  },
+  "_candidates/g3_02_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, narrow Vietnamese alley in daylight, parked cars along the wall, a small bus ahead, two people walking, car hood at the bottom of the frame, overcast flat light, no shadows",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2943
+  },
+  "g3_03.png": {
+    "prompt": "dashcam photo, 16:9, realistic, narrow Vietnamese alley in daylight, parked cars along the wall, a small bus ahead, two people walking, car hood at the bottom of the frame, a car crossing the junction at the end of the alley",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1950
+  },
+  "_candidates/g3_03_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, narrow Vietnamese alley in daylight, parked cars along the wall, a small bus ahead, two people walking, car hood at the bottom of the frame, a car crossing the junction at the end of the alley",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2950
+  },
+  "g3_04.png": {
+    "prompt": "dashcam photo, 16:9, realistic, narrow Vietnamese alley in daylight, parked cars along the wall, a small bus ahead, two people walking, car hood at the bottom of the frame, a woman with a shoulder pole walking close to the car",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1957
+  },
+  "_candidates/g3_04_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, narrow Vietnamese alley in daylight, parked cars along the wall, a small bus ahead, two people walking, car hood at the bottom of the frame, a woman with a shoulder pole walking close to the car",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2957
+  },
+  "g3_05.png": {
+    "prompt": "dashcam photo, 16:9, realistic, narrow Vietnamese alley in daylight, parked cars along the wall, a small bus ahead, two people walking, car hood at the bottom of the frame, the bus filling the upper half of the frame",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 1964
+  },
+  "_candidates/g3_05_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, narrow Vietnamese alley in daylight, parked cars along the wall, a small bus ahead, two people walking, car hood at the bottom of the frame, the bus filling the upper half of the frame",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2964
+  },
+  "g4_01.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese road in dense fog, a city bus ahead with taillights, a car between bus and camera, a person on the roadside, fog so thick the bus is a pale shape at 20 metres",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2036
+  },
+  "_candidates/g4_01_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese road in dense fog, a city bus ahead with taillights, a car between bus and camera, a person on the roadside, fog so thick the bus is a pale shape at 20 metres",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 3036
+  },
+  "g4_02.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese road in dense fog, a city bus ahead with taillights, a car between bus and camera, a person on the roadside, driving into a low sun, lens flare, pedestrians as silhouettes",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2043
+  },
+  "_candidates/g4_02_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese road in dense fog, a city bus ahead with taillights, a car between bus and camera, a person on the roadside, driving into a low sun, lens flare, pedestrians as silhouettes",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 3043
+  },
+  "g4_03.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese road in dense fog, a city bus ahead with taillights, a car between bus and camera, a person on the roadside, fog and spray on the windshield, wet road reflections",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2050
+  },
+  "_candidates/g4_03_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese road in dense fog, a city bus ahead with taillights, a car between bus and camera, a person on the roadside, fog and spray on the windshield, wet road reflections",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 3050
+  },
+  "g4_04.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese road in dense fog, a city bus ahead with taillights, a car between bus and camera, a person on the roadside, bus close and large, half cut by the left edge",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2057
+  },
+  "_candidates/g4_04_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese road in dense fog, a city bus ahead with taillights, a car between bus and camera, a person on the roadside, bus close and large, half cut by the left edge",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 3057
+  },
+  "g4_05.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese road in dense fog, a city bus ahead with taillights, a car between bus and camera, a person on the roadside, exiting a tunnel into bright daylight, a pedestrian at the exit",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2064
+  },
+  "_candidates/g4_05_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese road in dense fog, a city bus ahead with taillights, a car between bus and camera, a person on the roadside, exiting a tunnel into bright daylight, a pedestrian at the exit",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 3064
+  },
+  "g5_01.png": {
+    "prompt": "dashcam photo, 16:9, realistic, busy Vietnamese intersection at rush hour, a bus and two cars stopped side by side, four pedestrians crossing in front, car hood and left mirror visible, pedestrians large in the lower half",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2136
+  },
+  "_candidates/g5_01_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, busy Vietnamese intersection at rush hour, a bus and two cars stopped side by side, four pedestrians crossing in front, car hood and left mirror visible, pedestrians large in the lower half",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 3136
+  },
+  "g5_02.png": {
+    "prompt": "dashcam photo, 16:9, realistic, busy Vietnamese intersection at rush hour, a bus and two cars stopped side by side, four pedestrians crossing in front, a scooter rider passing between the cars",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2143
+  },
+  "_candidates/g5_02_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, busy Vietnamese intersection at rush hour, a bus and two cars stopped side by side, four pedestrians crossing in front, a scooter rider passing between the cars",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 3143
+  },
+  "g5_03.png": {
+    "prompt": "dashcam photo, 16:9, realistic, busy Vietnamese intersection at rush hour, a bus and two cars stopped side by side, four pedestrians crossing in front, evening rush hour, headlights on, wet road",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2150
+  },
+  "_candidates/g5_03_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, busy Vietnamese intersection at rush hour, a bus and two cars stopped side by side, four pedestrians crossing in front, evening rush hour, headlights on, wet road",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 3150
+  },
+  "g5_04.png": {
+    "prompt": "dashcam photo, 16:9, realistic, busy Vietnamese intersection at rush hour, a bus and two cars stopped side by side, four pedestrians crossing in front, the bus turning across the intersection, blocking the crosswalk",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2157
+  },
+  "_candidates/g5_04_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, busy Vietnamese intersection at rush hour, a bus and two cars stopped side by side, four pedestrians crossing in front, the bus turning across the intersection, blocking the crosswalk",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 3157
+  },
+  "g5_05.png": {
+    "prompt": "dashcam photo, 16:9, realistic, busy Vietnamese intersection at rush hour, a bus and two cars stopped side by side, four pedestrians crossing in front, shot through a dirty windshield, dust and water spots",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2164
+  },
+  "_candidates/g5_05_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, busy Vietnamese intersection at rush hour, a bus and two cars stopped side by side, four pedestrians crossing in front, shot through a dirty windshield, dust and water spots",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 3164
+  },
+  "g1_05_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, Vietnamese street at dusk, a city bus parked crosswise blocking the lane, a child in a red jacket stepping out from behind the bus, one child in front of the bus, a second still behind it",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2764
+  },
+  "g3_03_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, narrow Vietnamese alley in daylight, parked cars along the wall, a small bus ahead, two people walking, car hood at the bottom of the frame, a car crossing the junction at the end of the alley",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 2950
+  },
+  "g5_01_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, busy Vietnamese intersection at rush hour, a bus and two cars stopped side by side, four pedestrians crossing in front, car hood and left mirror visible, pedestrians large in the lower half",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 3136
+  },
+  "g5_05_s1.png": {
+    "prompt": "dashcam photo, 16:9, realistic, busy Vietnamese intersection at rush hour, a bus and two cars stopped side by side, four pedestrians crossing in front, shot through a dirty windshield, dust and water spots",
+    "negative": "cartoon, illustration, painting, 3d render, cgi, distorted faces, extra limbs, deformed hands, warped wheels, melted cars, blurry, low resolution, watermark, text overlay, caption, fisheye distortion, split image, collage",
+    "seed": 3164
+  }
+}
